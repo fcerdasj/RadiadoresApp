@@ -16,7 +16,7 @@ export default function DrawerLayout() {
           headerShown: true, // We show the header so the hamburger icon is visible to open the drawer
         }}>
         <Drawer.Screen
-          name="index"
+          name="page/index"
           options={{
             drawerLabel: 'Inicio',
             title: 'Inicio',
@@ -26,7 +26,7 @@ export default function DrawerLayout() {
           }}
         />
         <Drawer.Screen
-          name="explore"
+          name="page/explore"
           options={{
             drawerLabel: 'Explorar',
             title: 'Explorar',

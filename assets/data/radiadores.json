@@ -1,0 +1,272 @@
+[
+  {
+    "id": "1",
+    "marca": "DYNA / HINO",
+    "modelo": "250/300 3.0 TD 95 - 04",
+    "medida": "19 * 23 3/4 * 1 7/8",
+    "precio": 80000,
+    "imagen": "",
+    "codigo": "TO-060"
+  },
+  {
+    "id": "2",
+    "marca": "FORD-MAZDA",
+    "modelo": "ESCAPE / TRIBUTE 00-07",
+    "medida": "27 1/2 * 17 5/8 * 1 1/8",
+    "precio": 65000,
+    "imagen": "",
+    "codigo": "MA-013"
+  },
+  {
+    "id": "3",
+    "marca": "HINO",
+    "modelo": "500 PEQUEÑO",
+    "medida": "22 1/2 * 24 3/4 * 2",
+    "precio": 80000,
+    "imagen": "",
+    "codigo": "HINO1"
+  },
+  {
+    "id": "4",
+    "marca": "HINO",
+    "modelo": "DUTRO/300 2010 2016",
+    "medida": "23 5/8 * 22 * 1 1/2",
+    "precio": 80000,
+    "imagen": "",
+    "codigo": "TO-061"
+  },
+  {
+    "id": "5",
+    "marca": "HONDA",
+    "modelo": "CRV '97-01 2.0L RD1 AT",
+    "medida": "13 3/4 * 26 3/4 * 1",
+    "precio": 54000,
+    "imagen": "",
+    "codigo": "HO-013"
+  },
+  {
+    "id": "6",
+    "marca": "HONDA",
+    "modelo": "CIVIC '92-00 EK3/EG8 AT",
+    "medida": "13 3/4 * 14 1/2 * 1",
+    "precio": 46000,
+    "imagen": "",
+    "codigo": "HO-009"
+  },
+  {
+    "id": "7",
+    "marca": "HYUNDAI",
+    "modelo": "ACCENT BLUE-KIA RIO 11-16 / i-10 2014-2016 AT",
+    "medida": "19 1/2 * 15 5/8 * 1",
+    "precio": 50000,
+    "imagen": "",
+    "codigo": "HY-005"
+  },
+  {
+    "id": "8",
+    "marca": "HYUNDAI",
+    "modelo": "GRACE 96-04",
+    "medida": "15 3/4 * 22 3/8 * 1 1/2",
+    "precio": 59000,
+    "imagen": "",
+    "codigo": "HY-032"
+  },
+  {
+    "id": "9",
+    "marca": "HYUNDAI",
+    "modelo": "SONATA L4/V6 2.0/3.0 98-04 AT",
+    "medida": "15 3/4 * 28 1/4 * 5/8",
+    "precio": 45000,
+    "imagen": "",
+    "codigo": "21013"
+  },
+  {
+    "id": "10",
+    "marca": "HYUNDAI",
+    "modelo": "ACCENT 99-05",
+    "medida": "13 1/4 * 25 1/8 * 5/8",
+    "precio": 45000,
+    "imagen": "",
+    "codigo": "HY-002"
+  },
+  {
+    "id": "11",
+    "marca": "HYUNDAI",
+    "modelo": "ELANTRA 02 TORNILLO LATERAL ABAJO",
+    "medida": "14 3/4 * 26 1/16 * 1",
+    "precio": 55000,
+    "imagen": "",
+    "codigo": "HY-009"
+  },
+  {
+    "id": "12",
+    "marca": "HYUNDAI",
+    "modelo": "PORTER 96-04 2.4 L MT",
+    "medida": "15 3/4 * 22 3/8 * 1 1/4",
+    "precio": 60000,
+    "imagen": "",
+    "codigo": "HY-033"
+  },
+  {
+    "id": "13",
+    "marca": "HYUNDAI",
+    "modelo": "STAREX '97 1 FILA",
+    "medida": "25 5/8 * 17 1/4 * 1/2",
+    "precio": 40000,
+    "imagen": "",
+    "codigo": "HYS-35"
+  },
+  {
+    "id": "14",
+    "marca": "MITSUBISHI",
+    "modelo": "MONTERO SPORT '97-04 AT",
+    "medida": "16 3/4 * 25 * 1 1/4",
+    "precio": 62000,
+    "imagen": "",
+    "codigo": "MI-022"
+  },
+  {
+    "id": "15",
+    "marca": "MITSUBISHI",
+    "modelo": "MONTERO CACHETONA DIESEL",
+    "medida": "20 5/8 * 27 1/2 * 7/8",
+    "precio": 60000,
+    "imagen": "",
+    "codigo": "MI-019"
+  },
+  {
+    "id": "16",
+    "marca": "MITSUBISHI",
+    "modelo": "L200 DIESEL 1998-2006",
+    "medida": "16 3/4 * 23 1/2 * 1 1/2",
+    "precio": 55000,
+    "imagen": "",
+    "codigo": "MI-008"
+  },
+  {
+    "id": "17",
+    "marca": "MITSUBISHI",
+    "modelo": "MONTERO 01-16 GASOLINA (CACHETONA)",
+    "medida": "19 11/16 * 27 1/2 * 7/8",
+    "precio": 55000,
+    "imagen": "",
+    "codigo": "MI-020"
+  },
+  {
+    "id": "18",
+    "marca": "MITSUBISHI",
+    "modelo": "MONTERO 01-16 GASOLINA PANAL 1 FILA",
+    "medida": "19 11/16 * 27 1/2 * 5/8",
+    "precio": 40000,
+    "imagen": "",
+    "codigo": "MI-020D"
+  },
+  {
+    "id": "19",
+    "marca": "NISSAN",
+    "modelo": "SENTRA B13 '91-93 AT",
+    "medida": "12 5/8 * 25 3/4 * 1",
+    "precio": 55000,
+    "imagen": "",
+    "codigo": "NI-016"
+  },
+  {
+    "id": "20",
+    "marca": "SUZUKI",
+    "modelo": "VITARA '97 TA11",
+    "medida": "16 3/8 * 21 * 1",
+    "precio": 54000,
+    "imagen": "",
+    "codigo": "SZ-003"
+  },
+  {
+    "id": "21",
+    "marca": "SUZUKI",
+    "modelo": "SIDEKICK 2PTS '88-97 TA01 G16A",
+    "medida": "14 3/4 * 19 1/2 * 1 1/8",
+    "precio": 52000,
+    "imagen": "",
+    "codigo": "SZ-001"
+  },
+  {
+    "id": "22",
+    "marca": "TOYOTA",
+    "modelo": "CORAXI/COROLLA '05- CE120/1 AT",
+    "medida": "24 1/2 * 15 5/8 * 1",
+    "precio": 50000,
+    "imagen": "",
+    "codigo": "TO-007"
+  },
+  {
+    "id": "23",
+    "marca": "TOYOTA",
+    "modelo": "RAV4 L4 2.0 96-97 AT",
+    "medida": "13 3/4 * 28 * 1",
+    "precio": 59000,
+    "imagen": "",
+    "codigo": "TO-050"
+  },
+  {
+    "id": "24",
+    "marca": "TOYOTA",
+    "modelo": "RAV4 98-99 SXA15G",
+    "medida": "14 3/4 * 28 * 1",
+    "precio": 59000,
+    "imagen": "",
+    "codigo": "TO-051"
+  },
+  {
+    "id": "25",
+    "marca": "TOYOTA",
+    "modelo": "RAV4 ACA 00-05 BOQUILLA ESCUADRA",
+    "medida": "14 3/4 * 29 1/4 * 1",
+    "precio": 59000,
+    "imagen": "",
+    "codigo": "TO-052"
+  },
+  {
+    "id": "26",
+    "marca": "TOYOTA",
+    "modelo": "COROLLA ZZE 12 03-08 GASOLINA",
+    "medida": "22 3/8 * 14 1/2 * 1",
+    "precio": 50000,
+    "imagen": "",
+    "codigo": "TO-006"
+  },
+  {
+    "id": "27",
+    "marca": "TOYOTA",
+    "modelo": "HILUX/FORTUNER 3.0L 05-15 DIESEL",
+    "medida": "20 5/8 * 25 7/8 * 1",
+    "precio": 75000,
+    "imagen": "",
+    "codigo": "TO 024"
+  },
+  {
+    "id": "28",
+    "marca": "TOYOTA",
+    "modelo": "ECHO / SCION XA / XB L4 1.5 00-06 AT",
+    "medida": "13 3/4 * 18 7/8 * 1",
+    "precio": 48000,
+    "imagen": "",
+    "codigo": "TO-010"
+  },
+  {
+    "id": "29",
+    "marca": "TOYOTA",
+    "modelo": "RAV4 ACA 00-05 BOQUILLA RECTA",
+    "medida": "14 3/4 * 29 1/4 * 1",
+    "precio": 59000,
+    "imagen": "",
+    "codigo": "TO-053"
+  },
+  {
+    "id": "30",
+    "marca": "TOYOTA",
+    "modelo": "RAV4 ACA 00-05 BOQUILLA RECTA",
+    "medida": "14 3/4 * 29 1/4 * 1 1/2",
+    "precio": 35000,
+    "imagen": "",
+    "codigo": "TO-053D"
+  }
+]
